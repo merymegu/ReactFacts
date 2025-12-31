@@ -8,7 +8,7 @@ This section describes interesting facts about React, the popular JavaScript lib
 
 - **React was created by Facebook** - React was developed by Jordan Walke, a software engineer at Facebook, and was first deployed on Facebook's News Feed in 2011.
 
-- **It's a library, not a framework** - React is technically a JavaScript library focused on building UI components, not a full-fledged framework like Angular or Vue.
+- **It's a library, not a framework** - React is technically a JavaScript library focused on building UI components, not a full-fledged framework like Angular.
 
 - **Virtual DOM for performance** - React uses a Virtual DOM to improve performance by minimizing direct manipulation of the actual DOM, making updates faster and more efficient.
 
@@ -20,7 +20,7 @@ This section describes interesting facts about React, the popular JavaScript lib
 
 - **Large ecosystem** - React has a massive ecosystem with thousands of libraries, tools, and community-built components available through npm.
 
-- **Used by major companies** - Companies like Facebook, Instagram, Netflix, Airbnb, Uber, and many others use React in production.
+- **Used by major companies** - Companies like Meta (Facebook), Instagram, Netflix, Airbnb, Uber, and many others use React in production.
 
 - **React Native for mobile** - React's principles extend to mobile development through React Native, allowing developers to build native mobile apps using React.
 
